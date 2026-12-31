@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#211820">
+<title>Data Bot — Mission données propres | Maryem Mafrouz</title>
+<style>
+:root{color-scheme:dark;--bg:#10151B;--panel:#151B22;--line:#303C4A;--cream:#EAF2F7;--muted:#B9C6D4;--accent:#57E9BD;--green:#79E8BB}*{box-sizing:border-box}body{margin:0;font:16px/1.5 system-ui,sans-serif;color:var(--cream);background:radial-gradient(ellipse at 80% 0,#2B2646 0,transparent 43%),var(--bg);min-height:100vh}main{max-width:980px;margin:auto;padding:24px}a{color:var(--accent)}header{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;font-size:.87rem}header a{text-decoration:none}h1{font-size:clamp(2.1rem,6vw,3.9rem);letter-spacing:-.055em;line-height:1.02;margin:35px 0 10px}h1 span{color:var(--accent)}.intro{max-width:620px;color:var(--muted);margin:0 0 23px}.layout{display:grid;grid-template-columns:minmax(0,1.8fr) minmax(220px,1fr);gap:16px}.panel{background:linear-gradient(145deg,#202831,#151B22);border:1px solid var(--line);border-radius:20px;overflow:hidden}.board{position:relative;min-width:0;display:flex;align-items:center;justify-content:center;padding:8px}canvas{display:block;width:100%;max-width:650px;height:auto;touch-action:manipulation}.sidebar{padding:22px}.stats{display:grid;grid-template-columns:1fr 1fr;gap:12px}.stat{padding:12px;background:#10151B;border:1px solid var(--line);border-radius:14px}.stat b{display:block;font-size:1.65rem;letter-spacing:-.05em}.stat small{color:var(--muted)}.status{min-height:77px;margin:20px 0 15px;color:var(--cream);font-size:.95rem}.legend{display:grid;gap:7px;color:var(--muted);font-size:.85rem}.dot{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:7px;transform:rotate(45deg)}.controls{display:grid;grid-template:repeat(2,44px)/repeat(3,48px);gap:7px;justify-content:center;margin:18px auto}.controls button:first-child{grid-column:2}.controls button:nth-child(2){grid-column:1;grid-row:2}.controls button:nth-child(3){grid-column:2;grid-row:2}.controls button:nth-child(4){grid-column:3;grid-row:2}button{font:inherit;font-weight:700;border:1px solid #46636B;background:#253A42;color:var(--cream);cursor:pointer;border-radius:10px;transition:background .15s}button:hover{background:#31535A}button:focus-visible{outline:3px solid var(--green);outline-offset:3px}button:disabled{opacity:.5;cursor:default}.reset{background:#57E9BD;color:#10151B;width:100%;padding:11px;border:0}.reset:hover{background:#AEFFE5}.hint{font-size:.78rem;color:var(--muted);text-align:center}.footer{margin-top:20px;font-size:.85rem;color:var(--muted);display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}.win{color:var(--green)}@media(max-width:680px){main{padding:14px}.layout{grid-template-columns:1fr}.sidebar{padding:16px}.status{min-height:44px}.intro{font-size:.94rem}h1{margin-top:22px}.board{padding:0}}@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body><main>
+<header><a href="https://github.com/Maryem-M-c">← Profil GitHub</a><a href="https://mafrouz-maryem-portfolio.vercel.app/">Maryem Mafrouz · Portfolio</a></header>
+<h1>Data Bot<span>.</span></h1>
+<p class="intro">Mission données propres : récupère les six cubes de données et évite les anomalies avant d'épuiser ta batterie. Même un petit robot mérite un dataset propre !</p>
+<div class="layout">
+<section class="panel board" aria-label="Plateau de jeu isométrique"><canvas id="board" width="680" height="570" aria-label="Jeu Data Bot : utilise les flèches ou les boutons de direction" role="img"></canvas></section>
+<aside class="panel sidebar">
+<div class="stats"><div class="stat"><small>Données</small><b id="score">0 / 6</b></div><div class="stat"><small>Batterie</small><b id="energy">30</b></div></div>
+<p id="status" class="status" role="status" aria-live="polite">Bot prêt ! Une collecte vaut un sourire.</p>
+<div class="legend"><span><i class="dot" style="background:#79E8BB"></i>Donnée à collecter</span><span><i class="dot" style="background:#ee687b"></i>Anomalie : 3 points de batterie en plus</span></div>
+<div class="controls" aria-label="Déplacement"><button data-dir="up" aria-label="Haut">↑</button><button data-dir="left" aria-label="Gauche">←</button><button data-dir="down" aria-label="Bas">↓</button><button data-dir="right" aria-label="Droite">→</button></div>
+<p class="hint">Clavier : flèches ou ZQSD. Les directions suivent les axes du quadrillage.</p>
+<button class="reset" id="reset">Nouvelle mission</button>
+</aside></div>
+<footer class="footer"><span>Un mini-jeu original de portfolio · IA & Data Science</span><span>HTML · CSS · JavaScript</span></footer>
+</main>
+<script>
+'use strict';
+const canvas=document.querySelector('#board'),ctx=canvas.getContext('2d');
+const W=6,H=6,tw=94,th=46,ox=340,oy=116;
+const fixedData=[[1,0],[4,1],[0,3],[3,3],[5,4],[2,5]],hazards=[[2,0],[1,2],[4,3],[3,5],[0,5]];
+const D={up:[0,-1],down:[0,1],left:[-1,0],right:[1,0]};
+const key=(x,y)=>x+','+y;
+let state;
+function fresh(){return {x:0,y:0,energy:30,score:0,data:new Set(fixedData.map(([x,y])=>key(x,y))),done:false,message:'Bot prêt ! Une collecte vaut un sourire.'}}
+const anomalies=new Set(hazards.map(([x,y])=>key(x,y)));
+function pos(x,y){return [ox+(x-y)*tw/2,oy+(x+y)*th/2]}
+function poly(points,fill,stroke){ctx.beginPath();points.forEach(([x,y],i)=>i?ctx.lineTo(x,y):ctx.moveTo(x,y));ctx.closePath();if(fill){ctx.fillStyle=fill;ctx.fill()}if(stroke){ctx.strokeStyle=stroke;ctx.lineWidth=1;ctx.stroke()}}
+function oval(x,y,rx,ry,fill){ctx.beginPath();ctx.ellipse(x,y,rx,ry,0,0,Math.PI*2);ctx.fillStyle=fill;ctx.fill()}
+function round(x,y,w,h,r,fill){ctx.beginPath();ctx.roundRect(x,y,w,h,r);ctx.fillStyle=fill;ctx.fill()}
+function tile(x,y){let [a,b]=pos(x,y),q=tw/2-2,r=th/2-2;let dx=[[a,b-r],[a+q,b],[a,b+r],[a-q,b]];poly([[a-q,b],[a,b+r],[a,b+r+10],[a-q,b+10]],'#1B2734');poly([[a,b+r],[a+q,b],[a+q,b+10],[a,b+r+10]],'#151C24');poly(dx,(x+y)%2?'#26333F':'#354353','#536574')}
+function cube(x,y,bad){let [a,b]=pos(x,y),h=22,q=15,r=8,t=b-h;oval(a,b+4,18,8,'#19101977');poly([[a-q,t],[a,t+r],[a,b+8],[a-q,b]],bad?'#a63858':'#259c87');poly([[a,t+r],[a+q,t],[a+q,b],[a,b+8]],bad?'#dc5365':'#54c9a3');poly([[a,t-r],[a+q,t],[a,t+r],[a-q,t]],bad?'#ff9b9c':'#b5ffe0');if(bad){ctx.fillStyle='#fff2ea';ctx.font='bold 13px system-ui';ctx.textAlign='center';ctx.fillText('!',a,t+4)}}
+function robot(x,y){let [a,b]=pos(x,y);oval(a,b+5,26,12,'#110d19aa');round(a-17,b-25,34,29,9,'#7D63AE');round(a-23,b-55,46,37,12,'#9DCBCE');round(a-17,b-49,34,25,9,'#1B2637');oval(a-7,b-38,3.5,5,'#b5ffe0');oval(a+7,b-38,3.5,5,'#b5ffe0');ctx.beginPath();ctx.arc(a,b-35,5,.1,Math.PI-.1);ctx.strokeStyle='#fdddc9';ctx.lineWidth=1.4;ctx.stroke();round(a-26,b-42,6,13,3,'#745DA6');round(a+20,b-42,6,13,3,'#745DA6');round(a-2,b-65,4,11,2,'#B78DF4');oval(a,b-66,5,5,'#79E8BB');round(a-16,b-2,12,7,3,'#493A75');round(a+4,b-2,12,7,3,'#493A75')}
+function draw(){ctx.clearRect(0,0,680,570);const glow=ctx.createRadialGradient(340,248,40,340,248,325);glow.addColorStop(0,'#31364B');glow.addColorStop(1,'#151B22');ctx.fillStyle=glow;ctx.fillRect(0,0,680,570);for(let y=0;y<H;y++)for(let x=0;x<W;x++)tile(x,y);
+ for(let sum=0;sum<W+H-1;sum++){for(let x=0;x<W;x++){let y=sum-x;if(y<0||y>=H)continue;let k=key(x,y);if(state.data.has(k))cube(x,y,false);else if(anomalies.has(k))cube(x,y,true);if(x===state.x&&y===state.y)robot(x,y)}}
+ ctx.fillStyle='#B9C6D4';ctx.font='16px system-ui';ctx.textAlign='center';ctx.fillText('LABORATOIRE DE DONNÉES',340,420);ctx.font='13px system-ui';ctx.fillText('↑  ↓  ←  →   Déplace le robot sur les tuiles',340,450)}
+function move(dir){if(state.done||!D[dir])return;let [dx,dy]=D[dir],nx=state.x+dx,ny=state.y+dy;if(nx<0||nx>=W||ny<0||ny>=H)return;state.x=nx;state.y=ny;state.energy--;let k=key(nx,ny);if(state.data.delete(k)){state.score++;state.message='Donnée collectée ! Le dataset est plus propre.'}else if(anomalies.has(k)){state.energy-=3;state.message='Oups, anomalie ! Bot réclame un café.'}else{state.message='Analyse en cours… bip boop.'}state.energy=Math.max(0,state.energy);if(state.score===fixedData.length){state.done=true;state.message='Mission accomplie ! Félicitations, Data Engineer !'}else if(state.energy===0){state.done=true;state.message='Batterie vide ! Même les robots ont besoin de repos.'}render()}
+function render(){document.querySelector('#score').textContent=state.score+' / '+fixedData.length;document.querySelector('#energy').textContent=state.energy;let msg=document.querySelector('#status');msg.textContent=state.message;msg.classList.toggle('win',state.score===fixedData.length);document.querySelectorAll('[data-dir]').forEach(b=>b.disabled=state.done);draw()}
+document.querySelectorAll('[data-dir]').forEach(b=>b.addEventListener('click',()=>move(b.dataset.dir)));document.querySelector('#reset').addEventListener('click',()=>{state=fresh();render()});const keys={ArrowUp:'up',ArrowDown:'down',ArrowLeft:'left',ArrowRight:'right',z:'up',q:'left',s:'down',d:'right',w:'up',a:'left'};window.addEventListener('keydown',e=>{let d=keys[e.key]||keys[e.key.toLowerCase()];if(d&&!e.altKey&&!e.ctrlKey&&!e.metaKey){e.preventDefault();move(d)}});state=fresh();render();
+</script></body></html>

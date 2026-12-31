@@ -1,127 +1,186 @@
 <div align="center">
 
-![Maryem Mafrouz — Intelligence artificielle et Data Science — Stage PFE 2027](./banner.png)
+![Maryem Mafrouz — Intelligence Artificielle et Data Science, Stage PFE 2027](./assets/banner.png)
 
 # Maryem Mafrouz
 
-**Étudiante ingénieure en Intelligence Artificielle et Data Science à l'EMSI**
+**Étudiante ingénieure à l'EMSI · Intelligence Artificielle & Data Science**
 
-**Recherche de stage PFE de 6 mois à partir du 1er février 2027**
+**Recherche un stage PFE de 6 mois à partir du 1er février 2027**
 
-[![Portfolio](https://img.shields.io/badge/PORTFOLIO-Découvrir-723647?style=for-the-badge&logo=vercel&logoColor=white)](https://mafrouz-maryem-portfolio.vercel.app/)
-[![CV](https://img.shields.io/badge/CV-Télécharger-723647?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](./CV_Maryem_Mafrouz.pdf)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-080F14?style=for-the-badge&logo=linkedin&logoColor=57E9BD)](https://www.linkedin.com/in/maryem-mafrouz-3aab3b322/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-080F14?style=for-the-badge&logo=vercel&logoColor=B78DF4)](https://mafrouz-maryem-portfolio.vercel.app/)
+[![Gmail](https://img.shields.io/badge/Gmail-080F14?style=for-the-badge&logo=gmail&logoColor=57E9BD)](mailto:maryem.mafrouz04@gmail.com)
 
-[Consulter mon portfolio](https://mafrouz-maryem-portfolio.vercel.app/) · [Télécharger mon CV](./CV_Maryem_Mafrouz.pdf)
+[LinkedIn](https://www.linkedin.com/in/maryem-mafrouz-3aab3b322/) · [Portfolio et CV](https://mafrouz-maryem-portfolio.vercel.app/) · [Me contacter](mailto:maryem.mafrouz04@gmail.com)
 
 </div>
 
 ---
 
-## À propos de moi
+## À propos
 
 Étudiante en cycle ingénieur en Génie Informatique et Réseaux à l'École Marocaine des Sciences de l'Ingénieur (EMSI), orientée Intelligence Artificielle et Data Science.
 
-Je développe des applications intelligentes en associant Machine Learning, IA générative, ingénierie des données et développement logiciel. Mes projets couvrent notamment les assistants RAG multimodaux, l'analyse de données en temps réel, la vision par ordinateur et les systèmes distribués.
+Je conçois des applications intelligentes en combinant Machine Learning, IA générative, ingénierie des données et développement logiciel. Mes projets couvrent la recherche documentaire multimodale, l'analyse de données en temps réel, la vision par ordinateur et les systèmes distribués.
 
-Je recherche un **stage de fin d'études de six mois à partir du 1er février 2027**, dans lequel je pourrai contribuer à la conception, à l'évaluation et à l'intégration de solutions IA.
+```python
+# Mon prochain objectif
+profil = {
+    "domaine": ["Intelligence Artificielle", "Data Science"],
+    "recherche": "Stage PFE 2027",
+    "disponibilite": "Février 2027 — 6 mois",
+}
+```
 
-## Compétences techniques
+<div align="center">
 
-### Intelligence artificielle & Data Science
+<img src="./assets/data-network.gif" alt="Réseau de données 3D animé" width="250">
 
-![Python](https://img.shields.io/badge/Python-723647?style=flat-square&logo=python&logoColor=white)
-![Scikit-learn](https://img.shields.io/badge/Scikit--learn-723647?style=flat-square&logo=scikitlearn&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-723647?style=flat-square&logo=pytorch&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-723647?style=flat-square&logo=opencv&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-723647?style=flat-square&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-723647?style=flat-square&logo=numpy&logoColor=white)
-
-Machine Learning · NLP · Computer Vision · Classification · Détection d'anomalies · Évaluation de modèles
-
-### IA générative & systèmes agentiques
-
-![LangChain](https://img.shields.io/badge/LangChain-3D343A?style=flat-square&logo=langchain&logoColor=white)
-![LangGraph](https://img.shields.io/badge/LangGraph-3D343A?style=flat-square)
-![Qdrant](https://img.shields.io/badge/Qdrant-3D343A?style=flat-square)
-![MCP](https://img.shields.io/badge/MCP-3D343A?style=flat-square)
-![RAG](https://img.shields.io/badge/RAG-3D343A?style=flat-square)
-
-LLM · RAG multimodal · Embeddings · Recherche vectorielle · Reranking · Orchestration d'outils
-
-### Big Data & MLOps
-
-![Spark](https://img.shields.io/badge/Apache_Spark-723647?style=flat-square&logo=apachespark&logoColor=white)
-![Kafka](https://img.shields.io/badge/Apache_Kafka-723647?style=flat-square&logo=apachekafka&logoColor=white)
-![Delta Lake](https://img.shields.io/badge/Delta_Lake-723647?style=flat-square)
-![MLflow](https://img.shields.io/badge/MLflow-723647?style=flat-square&logo=mlflow&logoColor=white)
-![Airflow](https://img.shields.io/badge/Airflow-723647?style=flat-square&logo=apacheairflow&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-723647?style=flat-square&logo=docker&logoColor=white)
-
-Traitement batch et streaming · Pipelines de données · Suivi des expérimentations · Conteneurisation
-
-### Développement logiciel
-
-![FastAPI](https://img.shields.io/badge/FastAPI-3D343A?style=flat-square&logo=fastapi&logoColor=white)
-![Django](https://img.shields.io/badge/Django-3D343A?style=flat-square&logo=django&logoColor=white)
-![Flutter](https://img.shields.io/badge/Flutter-3D343A?style=flat-square&logo=flutter&logoColor=white)
-![Laravel](https://img.shields.io/badge/Laravel-3D343A?style=flat-square&logo=laravel&logoColor=white)
-![React](https://img.shields.io/badge/React-3D343A?style=flat-square&logo=react&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-3D343A?style=flat-square&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-3D343A?style=flat-square&logo=mysql&logoColor=white)
-![Git](https://img.shields.io/badge/Git-3D343A?style=flat-square&logo=git&logoColor=white)
-
-API REST · Microservices · SQL · Développement web et mobile · Git/GitHub
-
----
+</div>
 
 ## Projets sélectionnés
 
-### [MAINTiDOC — Assistant intelligent pour la maintenance industrielle](https://github.com/Maryem-M-c/MAINTiDOC)
+<table>
+<tr>
+<td width="50%" valign="top">
 
-Assistant RAG multimodal exploitant des manuels techniques, recherche sémantique, analyse visuelle et orchestration d'outils de maintenance avec validation humaine.
+### [MAINTiDOC](https://github.com/Maryem-M-c/MAINTiDOC)
+![RAG](https://img.shields.io/badge/RAG-57E9BD?style=flat-square&labelColor=151B22&color=155C50) ![LLM](https://img.shields.io/badge/IA_générative-B78DF4?style=flat-square&color=4A3668)
 
-- Indexation de 1 036 segments documentaires et 14 images.
-- Évaluation sur 34 questions : Recall@5 de 76,5 % à 85,3 % après reranking.
+Assistant RAG multimodal pour la maintenance industrielle. Recherche documentaire, vision et orchestration d'outils avec validation humaine.
 
-**Stack :** Python, FastAPI, Qdrant, BGE-M3, LangGraph, MCP, Streamlit.
+**Python · FastAPI · Qdrant · LangGraph · MCP**
 
-### FraudLens — Détection de fraude bancaire en temps réel
+[Voir le dépôt →](https://github.com/Maryem-M-c/MAINTiDOC)
 
-Plateforme décisionnelle combinant analyse historique et traitement streaming. Contribution au volet analytics et Machine Learning : préparation des données et comparaison de modèles Random Forest et GBT.
+</td>
+<td width="50%" valign="top">
 
-**Stack :** Spark MLlib, Kafka, Delta Lake, MLflow, Airflow, Docker.
+### FraudLens
+![ML](https://img.shields.io/badge/Machine_Learning-155C50?style=flat-square) ![Streaming](https://img.shields.io/badge/Big_Data-4A3668?style=flat-square)
 
-### [VisualSearch — Recherche d'images par similarité](https://github.com/Maryem-M-c/VisualSearch)
+Plateforme de détection de fraude bancaire en temps réel et d'analyse historique. Contribution analytics et Machine Learning.
 
-Pipeline de recherche visuelle CBIR : prétraitement, extraction de descripteurs HSV, LBP et HOG, apprentissage et recherche Top-K. Traitement de 1 000 images sur 20 classes Caltech101.
+**Spark MLlib · Kafka · Delta Lake · MLflow**
 
-**Stack :** Python, OpenCV, Scikit-image, Scikit-learn, Streamlit.
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-### [CyberSOC — Détection intelligente de cyberattaques](https://github.com/Maryem-M-c/CyberSOC)
+### [VisualSearch](https://github.com/Maryem-M-c/VisualSearch)
+![CV](https://img.shields.io/badge/Computer_Vision-155C50?style=flat-square)
 
-Application web SOC combinant classification des menaces et détection d'anomalies réseau, avec tableaux de bord dédiés aux utilisateurs.
+Recherche d'images similaires par couleur, texture et forme. Pipeline CBIR avec extraction HSV, LBP, HOG et apprentissage.
 
-**Stack :** Python, Django, XGBoost, Isolation Forest, Scikit-learn.
+**Python · OpenCV · Scikit-learn · Streamlit**
 
-### Reviewly — Revue de code assistée par IA
+[Voir le dépôt →](https://github.com/Maryem-M-c/VisualSearch)
 
-Intégration d'événements GitHub Pull Request via webhook, collecte des changements de code et agrégation de résultats d'analyse statique Bandit et Semgrep.
+</td>
+<td width="50%" valign="top">
 
-**Stack :** Python, FastAPI, GitHub API, Bandit, Semgrep, Docker.
+### [CyberSOC](https://github.com/Maryem-M-c/CyberSOC)
+![Cyber](https://img.shields.io/badge/Sécurité-4A3668?style=flat-square) ![ML](https://img.shields.io/badge/Machine_Learning-155C50?style=flat-square)
 
-### Radd Balek — Gestion intelligente de messages multicanaux
+Application web SOC associant classification des menaces, détection d'anomalies et tableaux de bord.
 
-Application mobile basée sur une architecture microservices. Le canal Telegram est intégré ; Gmail et WhatsApp Business sont prévus.
+**Python · Django · XGBoost · Isolation Forest**
 
-**Stack :** Flutter, Python, FastAPI, PostgreSQL, Docker, LLM.
+[Voir le dépôt →](https://github.com/Maryem-M-c/CyberSOC)
 
-*Projet en cours.*
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-### [Système intelligent de gestion de projets et d'affectation des tâches](https://github.com/Maryem-M-c/syst-me_intelligent_gestion_de_projets-)
+### Reviewly
+![Agents](https://img.shields.io/badge/Agents_IA-4A3668?style=flat-square)
 
-Projet de stage chez Soft Seven Art : application de gestion de projets avec quatre profils utilisateurs, recommandations de tâches, prédiction des retards et assistant conversationnel.
+Revue de code assistée par IA. Intégration des webhooks GitHub, collecte des modifications et analyse statique.
 
-**Stack :** Flutter, Laravel, MySQL, FastAPI, Scikit-learn, Gemini.
+**FastAPI · GitHub API · Bandit · Semgrep**
+
+</td>
+<td width="50%" valign="top">
+
+### Radd Balek
+![API](https://img.shields.io/badge/Microservices-155C50?style=flat-square) ![En cours](https://img.shields.io/badge/En_cours-4A3668?style=flat-square)
+
+Gestion intelligente de messages multicanaux. Canal Telegram intégré ; Gmail et WhatsApp Business prévus.
+
+**Flutter · FastAPI · PostgreSQL · Docker**
+
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
+
+### [Gestion intelligente de projets et d'affectation des tâches](https://github.com/Maryem-M-c/syst-me_intelligent_gestion_de_projets-)
+![Stage](https://img.shields.io/badge/Projet_de_stage-155C50?style=flat-square)
+
+Application développée lors du stage Soft Seven Art : gestion de projets et de tâches, recommandation IA, prédiction des retards et assistant conversationnel.
+
+**Flutter · Laravel · MySQL · FastAPI · Scikit-learn · Gemini**
+
+[Voir le dépôt →](https://github.com/Maryem-M-c/syst-me_intelligent_gestion_de_projets-)
+
+</td>
+</tr>
+</table>
+
+## Quelques réalisations techniques
+
+- **MAINTiDOC :** indexation de 1 036 segments et 14 images ; sur 34 questions d'évaluation, Recall@5 de 76,5 % à 85,3 % après reranking.
+- **VisualSearch :** traitement de 1 000 images sur 20 classes Caltech101, avec descripteurs HSV, LBP et HOG.
+- **Reviewly :** intégration et test d'un webhook GitHub pour recevoir les événements de pull request et agréger les analyses statiques.
+
+---
+
+## Compétences techniques
+
+### IA & Data Science
+
+![Python](https://img.shields.io/badge/Python-151B22?style=for-the-badge&logo=python&logoColor=57E9BD)
+![Scikit-learn](https://img.shields.io/badge/Scikit--learn-151B22?style=for-the-badge&logo=scikitlearn&logoColor=B78DF4)
+![Pandas](https://img.shields.io/badge/Pandas-151B22?style=for-the-badge&logo=pandas&logoColor=57E9BD)
+![NumPy](https://img.shields.io/badge/NumPy-151B22?style=for-the-badge&logo=numpy&logoColor=B78DF4)
+![PyTorch](https://img.shields.io/badge/PyTorch-151B22?style=for-the-badge&logo=pytorch&logoColor=57E9BD)
+![OpenCV](https://img.shields.io/badge/OpenCV-151B22?style=for-the-badge&logo=opencv&logoColor=B78DF4)
+
+Machine Learning · Classification · NLP · Computer Vision · Détection d'anomalies
+
+### IA générative & agents
+
+![LLM](https://img.shields.io/badge/LLM-151B22?style=for-the-badge)
+![RAG](https://img.shields.io/badge/RAG-151B22?style=for-the-badge)
+![LangChain](https://img.shields.io/badge/LangChain-151B22?style=for-the-badge&logo=langchain&logoColor=57E9BD)
+![LangGraph](https://img.shields.io/badge/LangGraph-151B22?style=for-the-badge)
+![Qdrant](https://img.shields.io/badge/Qdrant-151B22?style=for-the-badge)
+![MCP](https://img.shields.io/badge/MCP-151B22?style=for-the-badge)
+
+Embeddings · Reranking · Recherche vectorielle · Orchestration d'outils
+
+### Big Data & MLOps
+
+![Spark](https://img.shields.io/badge/Spark-151B22?style=for-the-badge&logo=apachespark&logoColor=57E9BD)
+![Kafka](https://img.shields.io/badge/Kafka-151B22?style=for-the-badge&logo=apachekafka&logoColor=B78DF4)
+![Delta Lake](https://img.shields.io/badge/Delta_Lake-151B22?style=for-the-badge)
+![MLflow](https://img.shields.io/badge/MLflow-151B22?style=for-the-badge&logo=mlflow&logoColor=57E9BD)
+![Airflow](https://img.shields.io/badge/Airflow-151B22?style=for-the-badge&logo=apacheairflow&logoColor=B78DF4)
+
+### Développement & outils
+
+![FastAPI](https://img.shields.io/badge/FastAPI-151B22?style=for-the-badge&logo=fastapi&logoColor=57E9BD)
+![Django](https://img.shields.io/badge/Django-151B22?style=for-the-badge&logo=django&logoColor=B78DF4)
+![Flutter](https://img.shields.io/badge/Flutter-151B22?style=for-the-badge&logo=flutter&logoColor=57E9BD)
+![Laravel](https://img.shields.io/badge/Laravel-151B22?style=for-the-badge&logo=laravel&logoColor=B78DF4)
+![React](https://img.shields.io/badge/React-151B22?style=for-the-badge&logo=react&logoColor=57E9BD)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-151B22?style=for-the-badge&logo=postgresql&logoColor=B78DF4)
+![MySQL](https://img.shields.io/badge/MySQL-151B22?style=for-the-badge&logo=mysql&logoColor=57E9BD)
+![Docker](https://img.shields.io/badge/Docker-151B22?style=for-the-badge&logo=docker&logoColor=B78DF4)
+![Git](https://img.shields.io/badge/Git-151B22?style=for-the-badge&logo=git&logoColor=57E9BD)
 
 ---
 
@@ -140,26 +199,30 @@ Projet de stage chez Soft Seven Art : application de gestion de projets avec qua
 
 ---
 
-## Contact
-
-**Disponible pour un stage PFE 2027 au Maroc.**
-
-[Portfolio professionnel](https://mafrouz-maryem-portfolio.vercel.app/) · [Consulter mon CV](./CV_Maryem_Mafrouz.pdf)
-
-## Activité GitHub — contributions 3D
-
-Ce calendrier est généré automatiquement à partir de mes contributions GitHub visibles. 
+## Activité GitHub en 3D
 
 <div align="center">
 
-![Calendrier des contributions GitHub de Maryem Mafrouz en 3D](./profile-3d-contrib/profile-night-view.svg)
+![Contributions GitHub 3D de Maryem Mafrouz](./profile-3d-contrib/profile-night-view.svg)
 
 </div>
 
-[Voir mon activité GitHub](https://github.com/Maryem-M-c?tab=overview)
+Calendrier généré depuis mes contributions GitHub visibles, avec mise à jour quotidienne après activation du workflow.
+
+## Mini-jeu Data Bot
+
+Une pause dans mon laboratoire IA : collecte six données utiles et évite les anomalies.
+
+[![Jouer à Data Bot](https://img.shields.io/badge/Jouer_à_Data_Bot-151B22?style=for-the-badge&logo=github&logoColor=57E9BD)](https://maryem-m-c.github.io/Maryem-M-c/)
+
+Le jeu est accessible après activation de GitHub Pages.
+
+---
 
 <div align="center">
 
-Merci pour votre visite !
+**Construisons ensemble des solutions IA utiles.**
+
+[Portfolio et CV](https://mafrouz-maryem-portfolio.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/maryem-mafrouz-3aab3b322/) · [Gmail](mailto:maryem.mafrouz04@gmail.com)
 
 </div>
