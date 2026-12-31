@@ -12,7 +12,7 @@
 [![Portfolio](https://img.shields.io/badge/Portfolio-080F14?style=for-the-badge&logo=vercel&logoColor=B78DF4)](https://mafrouz-maryem-portfolio.vercel.app/)
 [![Gmail](https://img.shields.io/badge/Gmail-080F14?style=for-the-badge&logo=gmail&logoColor=57E9BD)](mailto:maryem.mafrouz04@gmail.com)
 
-[LinkedIn](https://www.linkedin.com/in/maryem-mafrouz-3aab3b322/) · [Portfolio et CV](https://mafrouz-maryem-portfolio.vercel.app/) · [Me contacter](mailto:maryem.mafrouz04@gmail.com)
+
 
 </div>
 
