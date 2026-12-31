@@ -218,11 +218,18 @@ Une pause dans mon laboratoire IA : collecte six données utiles et évite les a
 Le jeu est accessible après activation de GitHub Pages.
 
 ---
+<h3 align="center">
+  Construisons ensemble des solutions IA utiles.
+</h3>
 
-<div align="center">
-
-**Construisons ensemble des solutions IA utiles.**
-
-[Portfolio et CV](https://mafrouz-maryem-portfolio.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/maryem-mafrouz-3aab3b322/) · [Gmail](mailto:maryem.mafrouz04@gmail.com)
-
-</div>
+<p align="center">
+  <a href="https://www.linkedin.com/in/maryem-mafrouz-3aab3b322/">
+    <img src="https://img.shields.io/badge/LinkedIn-080F14?style=for-the-badge&logo=linkedin&logoColor=57E9BD" alt="LinkedIn" />
+  </a>
+  <a href="https://mafrouz-maryem-portfolio.vercel.app/">
+    <img src="https://img.shields.io/badge/Portfolio-080F14?style=for-the-badge&logo=vercel&logoColor=B78DF4" alt="Portfolio" />
+  </a>
+  <a href="mailto:maryem.mafrouz04@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-080F14?style=for-the-badge&logo=gmail&logoColor=57E9BD" alt="Gmail" />
+  </a>
+</p>
